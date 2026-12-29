@@ -15,4 +15,3 @@ I manage infrastructure, DevOps, cloud FinOps and the platform at Golf Genius: t
   - The other shared services behind Golf Genius products
 - **Engineering leadership:** technical direction, planning and delivery across teams
 
-Most of my work lives in private repositories.

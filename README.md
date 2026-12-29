@@ -2,13 +2,16 @@
 
 **Senior Software Engineering Manager at [Golf Genius](https://www.golfgenius.com)**
 
-I manage the Golf Genius platform: the microservices and APIs our products are built on, the infrastructure they run on, and the sign-in and account security layer in front of them.
+I manage infrastructure, DevOps and the platform at Golf Genius: the systems our products run on, how they are built and shipped, and the shared services they are built on.
 
-### What I'm responsible for
+### What I manage
 
-- **Platform and microservices:** the shared services and APIs behind Golf Genius products
-- **Identity and access:** single sign-on across products, OAuth 2.0 and OpenID Connect, two-factor authentication and passkeys
-- **Infrastructure and DevOps:** Kubernetes, CI/CD, observability, reliability and cost
+- **Infrastructure:** Kubernetes, reliability, scaling and cost
+- **DevOps:** CI/CD, deployments and observability
+- **Platform:**
+  - API microservices
+  - Identity: single sign-on, OAuth 2.0 and OpenID Connect, two-factor authentication and passkeys
+  - The other shared services behind Golf Genius products
 - **Engineering leadership:** technical direction, planning and delivery across teams
 
 Most of my work lives in private repositories.

@@ -1,17 +1,11 @@
 ## Rares Salcudean
 
-**Senior Software Engineering Manager at [Golf Genius](https://www.golfgenius.com)**
+**Senior Software Engineering Manager at [Golf Genius](https://www.golfgenius.com)** · 11 years in software engineering
 
-I manage infrastructure, DevOps, cloud FinOps and the platform at Golf Genius: the systems our products run on, how they are built and shipped, what they cost to run, and the shared services they are built on.
+I run infrastructure, DevOps and the platform behind Golf Genius products.
 
-### What I manage
+- **Infrastructure and DevOps:** hosting, delivery pipelines and reliability for every Golf Genius product
+- **Cloud FinOps:** owner of the hosting budget, from forecasting to cost governance and optimization
+- **Platform:** the API microservices and identity services the products are built on
 
-- **Infrastructure:** Kubernetes, reliability and scaling
-- **DevOps:** CI/CD, deployments and observability
-- **Cloud FinOps:** cloud cost governance and optimization, hosting budget modeling and forecasting, capacity planning
-- **Platform:**
-  - API microservices
-  - Identity: single sign-on, OAuth 2.0 and OpenID Connect, two-factor authentication and passkeys
-  - The other shared services behind Golf Genius products
-- **Engineering leadership:** technical direction, planning and delivery across teams
-
+Most of my work lives in private repositories.
